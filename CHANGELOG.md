@@ -10,6 +10,11 @@ in text terminals.
 ## To be released
 ### Added
 ### Changed
+### Removed
+
+## VERSION 2026-12-21
+### Added
+### Changed
 * vito.xml updates [issue: 2643](https://github.com/metr-systems/operations/issues/2643)
 ### Removed
 
