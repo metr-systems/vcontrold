@@ -10,6 +10,7 @@ in text terminals.
 ## To be released
 ### Added
 ### Changed
+* vito.xml updates [issue: 2643](https://github.com/metr-systems/operations/issues/2643)
 ### Removed
 
 ## VERSION 2025-08-25
